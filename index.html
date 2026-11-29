@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aman Yadav | Data Analyst Portfolio</title>
+<meta name="description" content="Aman Yadav, MBA in Business Analytics. Power BI, SQL Server, Python and Excel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09050a;--surface:rgba(28,10,22,.8);--line:rgba(220,200,255,.18);--text:#f7f0f6;--muted:#d3c4d6;--accent:#c9b6ff;--accent2:#e0557f;--onaccent:#1b0f2e;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#09050a}}
+@media (prefers-color-scheme:light) and (max-width:0px){:root:not([data-theme="dark"]){--bg:#eef2ff;--surface:rgba(255,255,255,.82);--line:rgba(20,30,70,.16);--text:#0f1733;--muted:#44507a;--accent:#b88a00;--accent2:#0e8f86;--onaccent:#fff;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#09050a}
+:root[data-theme="light"]{--bg:#eef2ff;--surface:rgba(255,255,255,.82);--line:rgba(20,30,70,.16);--text:#0f1733;--muted:#44507a;--accent:#b88a00;--accent2:#0e8f86;--onaccent:#fff;color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:radial-gradient(900px 600px at 85% 8%,color-mix(in srgb,#9b7bff 22%,transparent),transparent 70%),radial-gradient(800px 600px at 5% 55%,color-mix(in srgb,#8a1c45 50%,transparent),transparent 70%),var(--bg);background-attachment:fixed;color:var(--text);font:400 16px/1.65 'IBM Plex Sans',system-ui,sans-serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(16px,4vw,48px);padding-top:calc(12px + env(safe-area-inset-top,0px));background:var(--surface);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav b{font-family:Sora,sans-serif;font-weight:800;letter-spacing:.02em}
+nav ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+main{position:relative;z-index:1}
+section{padding:64px clamp(18px,6vw,90px) 16px;max-width:1180px;margin:0 auto}
+#home{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:110px}
+.hero-t{font-size:clamp(40px,8vw,92px);font-weight:800;letter-spacing:-.02em}
+.role{font-family:Sora,sans-serif;font-size:clamp(18px,2.6vw,28px);color:var(--accent);margin:14px 0 18px;font-weight:600;min-height:1.4em}
+.lead{max-width:62ch;color:var(--muted);font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:500;border:1px solid var(--line);background:var(--surface);backdrop-filter:blur(10px);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:40px}
+.stats div{border-left:3px solid var(--accent2);padding-left:12px}
+.stats b{display:block;font:800 26px Sora,sans-serif}
+.stats span{color:var(--muted);font-size:14px}
+h2{font-size:clamp(28px,4.4vw,46px);margin-bottom:28px;letter-spacing:-.01em}
+.panel{background:var(--surface);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{transform-style:preserve-3d;transition:transform .15s ease-out,border-color .2s;will-change:transform}
+.card:hover{border-color:var(--accent)}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p,.panel li{color:var(--muted);margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tag{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--text)}
+.bar{margin:12px 0}
+.bar div{display:flex;justify-content:space-between;font-size:14px}
+.bar i{display:block;height:8px;border-radius:9px;background:var(--line);margin-top:6px;overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:9px;transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.in .bar i::after{transform:scaleX(1)}
+.tl{border-left:2px solid var(--accent2);padding-left:22px;margin-left:6px}
+.tl h3{font-size:22px}
+.meta{color:var(--accent);font-size:14px;font-weight:500}
+ul.plain{padding-left:20px;margin:10px 0 0}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.cert{display:flex;gap:12px;align-items:flex-start}
+.cert svg{flex:none;width:22px;height:22px;color:var(--accent)}
+.cert b{display:block;font-weight:500}.cert a{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}.cert a:hover{color:var(--accent)}
+.cert span{color:var(--muted);font-size:14px}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.big{font:800 clamp(22px,3.4vw,34px) Sora,sans-serif;word-break:break-word}
+.contact a.row{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;word-break:break-word}
+.contact a.row span:first-child{min-width:84px;color:var(--muted)}
+.contact a.row:hover{color:var(--accent)}
+footer{position:relative;z-index:1;text-align:center;padding:24px;color:var(--muted);font-size:14px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.bar i::after{transform:scaleX(1);transition:none}html{scroll-behavior:auto}}
+@media (max-width:640px){nav b{display:none}section{padding-top:48px}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav aria-label="Main">
+<b>Aman Yadav</b>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#certs">Certifications</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<main>
+<section id="home">
+<p class="meta">Hello, I’m</p>
+<h1 class="hero-t">Aman Yadav</h1>
+<div class="role" id="role" aria-live="off">Data Analyst</div>
+<p class="lead">MBA in Business Analytics graduate from the University of Lucknow. I turn raw operational data into KPI dashboards and clear insights that help teams decide faster.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View my projects</a>
+<a class="btn" href="mailto:yadavaman763734@gmail.com">Email me</a>
+<a class="btn" href="https://github.com/AMANYADAV7171" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/amanyadav7171/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<div class="stats">
+<div><b>3</b><span>Analytics projects</span></div>
+<div><b>1,600+</b><span>Records analysed</span></div>
+<div><b>7</b><span>Certifications</span></div>
+<div><b>0.47</b><span>Silhouette score, 4 segments</span></div>
+</div>
+</section>
+
+<section id="about" class="rv">
+<h2>About me</h2>
+<div class="panel"><p style="margin-top:0">MBA graduate in Business Analytics from the University of Lucknow who turns raw data into clear insights for smarter business decisions.</p>
+<p>At Future Interns, I worked on real-world analytics projects: data cleaning, interactive Power BI dashboards, sentiment analysis of student feedback, and K-Means clustering to find four customer segments for targeted marketing.</p>
+<p style="margin-bottom:0">I’m seeking a Data Analyst or Business Intelligence Analyst role where I can apply my analytical skills and create measurable business value.</p>
+<div class="tags"><span class="tag">Power BI</span><span class="tag">SQL Server</span><span class="tag">Python</span><span class="tag">Advanced Excel</span><span class="tag">Data visualisation</span><span class="tag">Business intelligence</span></div></div>
+</section>
+
+<section id="skills" class="rv">
+<h2>Skills</h2>
+<div class="grid">
+<div class="panel card"><h3>Reporting and visualisation</h3>
+<div class="bar"><div><span>Power BI (DAX, data modeling)</span><span>Strong</span></div><i style="--w:90%"></i></div>
+<div class="bar"><div><span>Advanced Excel</span><span>Strong</span></div><i style="--w:88%"></i></div>
+<div class="bar"><div><span>KPI dashboards</span><span>Strong</span></div><i style="--w:90%"></i></div></div>
+<div class="panel card"><h3>Technical</h3>
+<div class="bar"><div><span>SQL Server</span><span>Good</span></div><i style="--w:78%"></i></div>
+<div class="bar"><div><span>Python (Pandas, NumPy)</span><span>Good</span></div><i style="--w:80%"></i></div>
+<div class="bar"><div><span>Matplotlib, Seaborn</span><span>Good</span></div><i style="--w:75%"></i></div></div>
+<div class="panel card"><h3>Data analysis</h3>
+<div class="tags"><span class="tag">EDA</span><span class="tag">Statistical analysis</span><span class="tag">Root cause analysis</span><span class="tag">Trend analysis</span><span class="tag">Business performance analysis</span><span class="tag">Data cleaning</span><span class="tag">Data preprocessing</span></div></div>
+<div class="panel card"><h3>Business and communication</h3>
+<div class="tags"><span class="tag">Process improvement</span><span class="tag">Workflow optimization</span><span class="tag">Problem solving</span><span class="tag">Data-driven decisions</span><span class="tag">Stakeholder management</span><span class="tag">Cross-functional collaboration</span><span class="tag">Customer behaviour analysis</span></div></div>
+</div>
+</section>
+
+<section id="experience" class="rv">
+<h2>Experience</h2>
+<div class="tl">
+<h3>Data Science and Analytics Intern</h3>
+<div class="meta">Future Interns | June 2025 to July 2025</div>
+<div class="panel" style="margin-top:14px"><ul class="plain" style="margin:0">
+<li>Cleaned and prepared multiple datasets (500 Myntra sales orders, 1,000+ student feedback records, 110 customer profiles) with Python, Excel and Power Query.</li>
+<li>Built interactive Power BI dashboards with KPIs, slicers and drill-down decomposition trees for Myntra sales (by brand, category, gender, city) and student feedback (ratings, sentiment).</li>
+<li>Used TextBlob and VADER for sentiment analysis, and K-Means with the Elbow Method to segment customers into 4 groups (silhouette score 0.47) for targeted marketing.</li>
+<li>Presented insights and summary reports to stakeholders and worked with cross-functional teams to improve reporting turnaround time.</li></ul></div>
+</div>
+</section>
+
+<section id="projects" class="rv">
+<h2>Projects</h2>
+<div class="grid">
+<article class="panel card"><h3>Myntra Sales Dashboard</h3>
+<p>Business-performance dashboard on 500 Myntra sales orders.</p><ul class="plain"><li>Compared brand performance, product categories, customer demographics and sales trends.</li><li>Built an interactive Power BI dashboard with KPIs, charts and filters.</li><li>Turned the views into clear business insights.</li></ul>
+<div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Data visualisation</span></div>
+<div class="btns"><a class="btn" href="https://github.com/AMANYADAV7171/myntra-sales-insights" target="_blank" rel="noopener">View on GitHub</a></div></article>
+<article class="panel card"><h3>Student Feedback Analysis</h3>
+<p>Analysis of 1,000+ student feedback records.</p><ul class="plain"><li>Assessed teaching effectiveness, course structure and student recommendations.</li><li>Cleaned the data and ran exploratory and sentiment analysis in Python.</li><li>Built a Power BI dashboard for KPIs, ratings and feedback insights.</li></ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Sentiment analysis</span></div>
+<div class="btns"><a class="btn" href="https://github.com/AMANYADAV7171/FUTUREINTERNS_DS-A/blob/main/Task-3/COLLEGE%20EVENT%20FEEDBACK.pbix" target="_blank" rel="noopener">View on GitHub</a></div></article>
+<article class="panel card"><h3>Customer Segmentation</h3>
+<p>Machine-learning segmentation of 110 customer profiles.</p><ul class="plain"><li>Applied K-Means with feature scaling, the Elbow Method and Silhouette Score.</li><li>Found 4 customer segments (silhouette score 0.47).</li><li>Translated segments into targeted marketing actions, using AI-assisted development to speed up analysis and charts.</li></ul>
+<div class="tags"><span class="tag">Python</span><span class="tag">Machine learning</span><span class="tag">AI-assisted development</span></div>
+<div class="btns"><a class="btn" href="https://github.com/AMANYADAV7171/customer-segmentation-project-by-python" target="_blank" rel="noopener">View on GitHub</a></div></article>
+</div>
+</section>
+
+<section id="certs" class="rv">
+<h2>Certifications</h2>
+<div class="certs">
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://lnkd.in/p/dbjuBma3" target="_blank" rel="noopener">Career Essentials in Business Analytics</a></b><span>Microsoft and LinkedIn Learning</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://lnkd.in/p/d-2wXyyT" target="_blank" rel="noopener">Power BI for Beginners</a></b><span>Microsoft / Simplilearn</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_qjJP32qyFqK67AkK5_1752737243290_completion_certificate.pdf" target="_blank" rel="noopener">Data Analytics Job Simulation</a></b><span>Deloitte Australia, Forage</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_qjJP32qyFqK67AkK5_1748892910003_completion_certificate.pdf" target="_blank" rel="noopener">GenAI-Powered Data Analytics Job Simulation</a></b><span>Tata Group, Forage</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://lnkd.in/p/d-jbSNDn" target="_blank" rel="noopener">TCS iON Career Edge: Young Professional</a></b><span>Tata Consultancy Services</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_qjJP32qyFqK67AkK5_1748287562789_completion_certificate.pdf" target="_blank" rel="noopener">Cyber Job Simulation</a></b><span>Deloitte Australia, Forage</span></div></div>
+<div class="panel cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg><div><b>Foundations: Data, Data, Everywhere</b><span>Google Data Analytics, Coursera</span></div></div>
+</div>
+</section>
+
+<section id="education" class="rv">
+<h2>Education</h2>
+<div class="edu">
+<div class="panel card"><div class="meta">2024 to 2026</div><h3>MBA, Business Analytics</h3><p>University of Lucknow</p></div>
+<div class="panel card"><div class="meta">2021 to 2024</div><h3>Bachelor of Commerce (B.Com)</h3><p>University of Lucknow</p></div>
+</div>
+</section>
+
+<section id="contact" class="rv">
+<h2>Let’s work together</h2>
+<div class="panel contact">
+<p class="big" style="margin:0 0 12px">I’m open to data analyst and business intelligence roles.</p>
+<a class="row" href="mailto:yadavaman763734@gmail.com"><span>Email</span><span>yadavaman763734@gmail.com</span></a>
+<a class="row" href="tel:+919305402100"><span>Phone</span><span>+91 93054 02100</span></a>
+<a class="row" href="https://www.linkedin.com/in/amanyadav7171/" target="_blank" rel="noopener"><span>LinkedIn</span><span>linkedin.com/in/amanyadav7171</span></a>
+<a class="row" href="https://github.com/AMANYADAV7171" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/AMANYADAV7171</span></a>
+</div>
+</section>
+</main>
+<footer>© 2026 Aman Yadav. Built with Three.js.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Rotating role text
+var roles=['Data Analyst','Business Intelligence Analyst','Power BI Developer','Reporting Analyst'],ri=0,el=document.getElementById('role');
+if(!reduce){setInterval(function(){ri=(ri+1)%roles.length;el.textContent=roles[ri]},2600)}
+// Reveal on scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in')}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
+// Card tilt
+if(!reduce&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg)'});
+c.addEventListener('mouseleave',function(){c.style.transform=''})})}
+// 3D scene: rotating data network
+try{
+if(typeof THREE==='undefined')return;
+var cv=document.getElementById('gl'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,200);C.position.set(0,0,15);
+// soft round sprite
+var sc=document.createElement('canvas');sc.width=sc.height=64;var sx=sc.getContext('2d'),gr=sx.createRadialGradient(32,32,0,32,32,32);
+gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.35,'rgba(255,255,255,.8)');gr.addColorStop(1,'rgba(255,255,255,0)');sx.fillStyle=gr;sx.fillRect(0,0,64,64);
+var sprite=new THREE.CanvasTexture(sc);
+var G=new THREE.Group();S.add(G);
+// nodes on a jittered sphere, connected when close
+var N=110,P=[],cols=[],nodePos=new Float32Array(N*3),c1=new THREE.Color(0xe0557f),c2=new THREE.Color(0xbfa9ff);
+for(var i=0;i<N;i++){
+var y=1-(i/(N-1))*2,rad=Math.sqrt(1-y*y),th=i*2.399963,rr=5.2*(.85+Math.random()*.3);
+var p=new THREE.Vector3(Math.cos(th)*rad*rr,y*rr,Math.sin(th)*rad*rr);P.push(p);
+nodePos.set([p.x,p.y,p.z],i*3);var c=c1.clone().lerp(c2,Math.random());cols.push(c.r,c.g,c.b)}
+var ng=new THREE.BufferGeometry();ng.setAttribute('position',new THREE.BufferAttribute(nodePos,3));ng.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));
+G.add(new THREE.Points(ng,new THREE.PointsMaterial({size:.45,map:sprite,vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending})));
+var lp=[];for(var a=0;a<N;a++)for(var b=a+1;b<N;b++){if(P[a].distanceTo(P[b])<2.9){lp.push(P[a].x,P[a].y,P[a].z,P[b].x,P[b].y,P[b].z)}}
+var lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(lp,3));
+G.add(new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0xbfa9ff,transparent:true,opacity:.35})));
+// core and rings
+var core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.7,1),new THREE.MeshBasicMaterial({color:0xe0557f,wireframe:true,transparent:true,opacity:.55}));G.add(core);
+var core2=new THREE.Mesh(new THREE.IcosahedronGeometry(2.6,0),new THREE.MeshBasicMaterial({color:0xbfa9ff,wireframe:true,transparent:true,opacity:.25}));G.add(core2);
+var ring1=new THREE.Mesh(new THREE.TorusGeometry(7,.03,8,160),new THREE.MeshBasicMaterial({color:0xbfa9ff,transparent:true,opacity:.5}));ring1.rotation.x=1.2;G.add(ring1);
+var ring2=new THREE.Mesh(new THREE.TorusGeometry(7.6,.03,8,160),new THREE.MeshBasicMaterial({color:0xe0557f,transparent:true,opacity:.45}));ring2.rotation.set(.5,0,.9);G.add(ring2);
+// background dust
+var pc=700,pg=new THREE.BufferGeometry(),pp=new Float32Array(pc*3);for(var k=0;k<pc*3;k++)pp[k]=(Math.random()-.5)*70;
+pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
+var dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0xe3d8ff,size:.12,map:sprite,transparent:true,opacity:.55,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(dust);
+var mx=0,my=0,sy=0;
+addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+addEventListener('scroll',function(){sy=scrollY/Math.max(1,document.body.scrollHeight-innerHeight)},{passive:true});
+function size(){var w=innerWidth,h=innerHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();var m=w<700;G.position.set(m?0:6.5,m?2:0,m?-6:-2);G.scale.setScalar(m?.7:1)}
+addEventListener('resize',size);size();
+var clock=new THREE.Clock();
+function frame(){
+var t=reduce?0:clock.getElapsedTime();
+G.rotation.y=t*.12+sy*3+mx*.5;G.rotation.x=my*.3+sy*.6;
+core.rotation.y=-t*.4;core.rotation.x=t*.25;core2.rotation.y=t*.2;
+var s=1+Math.sin(t*1.5)*.05;core.scale.setScalar(s);
+ring1.rotation.z=t*.15;ring2.rotation.y=t*.12;
+dust.rotation.y=t*.01+sy*.5;
+C.position.x=mx*1.2;C.position.y=-my*.8;C.lookAt(0,0,0);
+R.render(S,C);
+if(!reduce)requestAnimationFrame(frame)}
+frame();
+if(reduce){addEventListener('scroll',frame,{passive:true});addEventListener('resize',frame)}
+}catch(e){console.warn('3D disabled',e)}
+})();
+</script>
+</body>
+</html>
